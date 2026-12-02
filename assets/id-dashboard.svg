@@ -1,131 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Saad Muzaffar Awan ID badge and operational metrics dashboard" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 640" width="1080" height="640" role="img" aria-label="Saad Muzaffar Awan ID badge and operational metrics dashboard">
   <defs>
-    <radialGradient id="ambCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#2dd4ff" stop-opacity="0.3"/><stop offset="100%" stop-color="#2dd4ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="ambAmber" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#ffb020" stop-opacity="0.22"/><stop offset="100%" stop-color="#ffb020" stop-opacity="0"/>
-    </radialGradient>
     <linearGradient id="barFillC" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#0a3b4d"/><stop offset="1" stop-color="#5fe3ff"/>
+      <stop offset="0" stop-color="#083142"/><stop offset="1" stop-color="#00e5ff"/>
     </linearGradient>
     <linearGradient id="sheen2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="scanLine" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#5fe3ff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#5fe3ff" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#5fe3ff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset="0.5" stop-color="#00e5ff" stop-opacity="0.95"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dots2" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#2dd4ff" fill-opacity="0.1"/>
-    </pattern>
-    <filter id="glowC" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="softShadow2" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
-    </filter>
-    <clipPath id="cardClip2"><rect x="-150" y="-10" width="300" height="340" rx="16"/></clipPath>
-    <clipPath id="barcodeClip"><rect x="0" y="0" width="236" height="40"/></clipPath>
+    <pattern id="dots2" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#00e5ff" fill-opacity="0.08"/></pattern>
+    <filter id="glowC" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="softShadow2" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.6"/></filter>
+    <clipPath id="cardClip2"><rect x="-125" y="-10" width="250" height="400" rx="16"/></clipPath>
+    <clipPath id="barcodeClip"><rect x="0" y="0" width="190" height="40"/></clipPath>
   </defs>
 
-  <!-- outer frame -->
-  <rect width="1200" height="760" rx="18" fill="#030507" stroke="#2dd4ff" stroke-opacity="0.45" stroke-width="1.5"/>
-  <rect width="1200" height="760" rx="18" fill="url(#dots2)"/>
-  <circle cx="140" cy="120" r="220" fill="url(#ambCyan)"/>
-  <circle cx="1040" cy="620" r="260" fill="url(#ambAmber)"/>
+  <rect width="1080" height="640" rx="18" fill="#000000" stroke="#00e5ff" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect width="1080" height="640" rx="18" fill="url(#dots2)"/>
 
-  <!-- chrome bar -->
-  <rect width="1200" height="42" rx="18" fill="#050709"/>
-  <rect y="28" width="1200" height="14" fill="#050709"/>
+  <rect width="1080" height="42" rx="18" fill="#000000"/>
+  <rect y="28" width="1080" height="14" fill="#000000"/>
   <circle cx="26" cy="21" r="6" fill="#ff5f56"/><circle cx="48" cy="21" r="6" fill="#ffbd2e"/><circle cx="70" cy="21" r="6" fill="#27c93f"/>
-  <text x="96" y="26" font-family="'Courier New',monospace" font-size="13" fill="#5a7585">saad@kali:~/id-dashboard</text>
+  <text x="96" y="26" font-family="'Courier New',monospace" font-size="13" fill="#8a8a8a">saad@kali:~/id-dashboard</text>
   <g font-family="'Courier New',monospace" font-size="12">
-    <circle cx="1060" cy="21" r="4" fill="#ff3b4e"><animate attributeName="opacity" values="1;0.2;1" dur="1.1s" repeatCount="indefinite"/></circle>
-    <text x="1070" y="25" fill="#ff8696">REC</text>
-    <circle cx="1112" cy="21" r="4" fill="#27c93f"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
-    <text x="1122" y="25" fill="#5fe3ff">SYS</text>
+    <circle cx="960" cy="21" r="4" fill="#ff2d2d"><animate attributeName="opacity" values="1;0.2;1" dur="1.1s" repeatCount="indefinite"/></circle>
+    <text x="970" y="25" fill="#ff8080">REC</text>
+    <circle cx="1012" cy="21" r="4" fill="#27c93f"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="1022" y="25" fill="#00e5ff">SYS</text>
   </g>
 
-  <!-- ================= PENDULUM ID CARD ================= -->
-  <g transform="translate(260,62)">
+  <!-- ================= PENDULUM ID CARD — true portrait ratio ================= -->
+  <g transform="translate(220,55)">
     <g>
       <animateTransform attributeName="transform" type="rotate" values="-4 0 0;4 0 0;-4 0 0" dur="4.5s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <path d="M -16,0 L 16,0 L 24,110 L -24,110 Z" fill="#17365e" fill-opacity="0.9"/>
+      <line x1="0" y1="0" x2="0" y2="110" stroke="#00e5ff" stroke-opacity="0.4" stroke-width="2"/>
+      <circle cx="0" cy="-10" r="9" fill="none" stroke="#00e5ff" stroke-width="3"/>
+      <rect x="-13" y="102" width="26" height="16" rx="4" fill="#000000" stroke="#00e5ff"/>
 
-      <!-- strap -->
-      <path d="M -16,0 L 16,0 L 26,120 L -26,120 Z" fill="#17365e" fill-opacity="0.9"/>
-      <line x1="0" y1="0" x2="0" y2="120" stroke="#5fe3ff" stroke-opacity="0.45" stroke-width="2"/>
-      <circle cx="0" cy="-10" r="9" fill="none" stroke="#5fe3ff" stroke-width="3"/>
-      <rect x="-14" y="112" width="28" height="16" rx="4" fill="#07141f" stroke="#5fe3ff"/>
+      <g transform="translate(0,118)" filter="url(#softShadow2)">
+        <rect x="-125" y="-10" width="250" height="400" rx="16" fill="#000000" stroke="#00e5ff" stroke-opacity="0.65" stroke-width="1.5"/>
 
-      <!-- card body: clear vertical hierarchy, consistent 8px rhythm -->
-      <g transform="translate(0,128)" filter="url(#softShadow2)">
-        <rect x="-150" y="-10" width="300" height="340" rx="16" fill="#050a0f" stroke="#2dd4ff" stroke-opacity="0.65" stroke-width="1.5"/>
-        <rect x="-150" y="-10" width="300" height="340" rx="16" fill="url(#ambCyan)" opacity="0.35"/>
-
-        <!-- continuous light sheen sweep -->
         <g clip-path="url(#cardClip2)">
-          <rect x="-400" y="-10" width="160" height="360" fill="url(#sheen2)" transform="rotate(18)">
-            <animateTransform attributeName="transform" type="translate" values="-50 0;420 0;-50 0" dur="5s" repeatCount="indefinite" additive="sum"/>
+          <rect x="-380" y="-10" width="150" height="420" fill="url(#sheen2)" transform="rotate(18)">
+            <animateTransform attributeName="transform" type="translate" values="-50 0;400 0;-50 0" dur="5s" repeatCount="indefinite" additive="sum"/>
           </rect>
         </g>
 
-        <!-- 1. org label, top-most, smallest weight -->
-        <text x="0" y="20" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" font-weight="bold" fill="#8fb8ff" letter-spacing="2">PAF-IAST // CYBER SECURITY</text>
-        <text x="0" y="34" text-anchor="middle" font-family="'Courier New',monospace" font-size="8.5" fill="#5a7080" letter-spacing="1.5">AUTHORIZED PERSONNEL</text>
+        <text x="0" y="20" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" font-weight="bold" fill="#5a9bff" letter-spacing="2">PAF-IAST // CYBER SECURITY</text>
+        <text x="0" y="34" text-anchor="middle" font-family="'Courier New',monospace" font-size="8.5" fill="#777777" letter-spacing="1.5">AUTHORIZED PERSONNEL</text>
 
-        <!-- pulsing amber rule — continuously animated -->
-        <rect x="-64" y="42" width="128" height="3" rx="1.5" fill="#ffb020">
+        <rect x="-60" y="44" width="120" height="3" rx="1.5" fill="#ff7a00">
           <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
-          <animate attributeName="width" values="100;128;100" dur="2.2s" repeatCount="indefinite"/>
-          <animate attributeName="x" values="-50;-64;-50" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="width" values="94;120;94" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="-47;-60;-47" dur="2.2s" repeatCount="indefinite"/>
         </rect>
 
-        <!-- 2. avatar — visual anchor -->
-        <polygon points="0,64 34,84 34,122 0,142 -34,122 -34,84" fill="none" stroke="#2dd4ff" stroke-width="2" filter="url(#glowC)"/>
-        <text x="0" y="110" text-anchor="middle" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#5fe3ff" filter="url(#glowC)">SM</text>
+        <polygon points="0,68 38,90 38,132 0,154 -38,132 -38,90" fill="none" stroke="#00e5ff" stroke-width="2" filter="url(#glowC)"/>
+        <text x="0" y="119" text-anchor="middle" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00e5ff" filter="url(#glowC)">SM</text>
 
-        <!-- 3. name — dominant text element -->
-        <text x="0" y="170" text-anchor="middle" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#f3f8fc" letter-spacing="0.5">SAAD MUZAFFAR AWAN</text>
+        <text x="0" y="190" text-anchor="middle" font-family="'Courier New',monospace" font-size="19" font-weight="bold" fill="#ffffff" letter-spacing="0.3">SAAD MUZAFFAR</text>
+        <text x="0" y="211" text-anchor="middle" font-family="'Courier New',monospace" font-size="19" font-weight="bold" fill="#ffffff" letter-spacing="0.3">AWAN</text>
 
-        <!-- 4. handle — secondary -->
-        <text x="0" y="190" text-anchor="middle" font-family="'Courier New',monospace" font-size="12.5" fill="#5fe3ff">@saadmuzaffarawan-spec</text>
+        <text x="0" y="232" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" fill="#00e5ff">@saadmuzaffarawan-spec</text>
+        <text x="0" y="249" text-anchor="middle" font-family="'Courier New',monospace" font-size="9.5" fill="#9a9a9a">CYBERSECURITY UNDERGRAD · HARIPUR, PK</text>
 
-        <!-- 5. role / location — tertiary, muted -->
-        <text x="0" y="207" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" fill="#7c92a3">CYBERSECURITY UNDERGRAD · HARIPUR, PK</text>
+        <rect x="-78" y="262" width="156" height="25" rx="12.5" fill="#000000" stroke="#ff7a00" stroke-width="1.4"/>
+        <text x="0" y="279" text-anchor="middle" font-family="'Courier New',monospace" font-size="10.5" font-weight="bold" fill="#ff7a00" letter-spacing="0.5">RANK #1 / 150 INTERNS</text>
 
-        <!-- 6. credential — distinct pill, visually separated -->
-        <rect x="-82" y="218" width="164" height="24" rx="12" fill="#0a1a12" stroke="#ffb020" stroke-width="1.3"/>
-        <text x="0" y="234" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" font-weight="bold" fill="#ffb020" letter-spacing="0.5">RANK #1 / 150 INTERNS</text>
+        <line x1="-95" y1="304" x2="95" y2="304" stroke="#2a2a2a" stroke-width="1"/>
 
-        <!-- divider -->
-        <line x1="-118" y1="258" x2="118" y2="258" stroke="#1a2b35" stroke-width="1"/>
-
-        <!-- 7. barcode — continuously scanning -->
-        <g transform="translate(-118,270)">
-          <g font-family="monospace" clip-path="url(#barcodeClip)">
-            <rect x="0" y="0" width="3" height="40" fill="#c7d6de"/><rect x="5" y="0" width="1" height="40" fill="#c7d6de"/>
-            <rect x="9" y="0" width="4" height="40" fill="#c7d6de"/><rect x="16" y="0" width="2" height="40" fill="#c7d6de"/>
-            <rect x="20" y="0" width="1" height="40" fill="#c7d6de"/><rect x="24" y="0" width="3" height="40" fill="#c7d6de"/>
-            <rect x="30" y="0" width="1" height="40" fill="#c7d6de"/><rect x="34" y="0" width="5" height="40" fill="#c7d6de"/>
-            <rect x="42" y="0" width="2" height="40" fill="#c7d6de"/><rect x="47" y="0" width="1" height="40" fill="#c7d6de"/>
-            <rect x="51" y="0" width="3" height="40" fill="#c7d6de"/><rect x="57" y="0" width="1" height="40" fill="#c7d6de"/>
-            <rect x="61" y="0" width="4" height="40" fill="#c7d6de"/><rect x="68" y="0" width="2" height="40" fill="#c7d6de"/>
-            <rect x="73" y="0" width="1" height="40" fill="#c7d6de"/><rect x="77" y="0" width="3" height="40" fill="#c7d6de"/>
-            <rect x="83" y="0" width="1" height="40" fill="#c7d6de"/><rect x="87" y="0" width="5" height="40" fill="#c7d6de"/>
-            <rect x="95" y="0" width="2" height="40" fill="#c7d6de"/><rect x="100" y="0" width="1" height="40" fill="#c7d6de"/>
-            <rect x="104" y="0" width="3" height="40" fill="#c7d6de"/><rect x="110" y="0" width="1" height="40" fill="#c7d6de"/>
-            <rect x="114" y="0" width="4" height="40" fill="#c7d6de"/><rect x="121" y="0" width="2" height="40" fill="#c7d6de"/>
-            <rect x="126" y="0" width="1" height="40" fill="#c7d6de"/><rect x="130" y="0" width="3" height="40" fill="#c7d6de"/>
-            <!-- continuously moving scan laser -->
-            <rect x="0" y="-6" width="236" height="10" fill="url(#scanLine)">
-              <animate attributeName="y" values="-6;36;-6" dur="2.4s" repeatCount="indefinite"/>
-            </rect>
+        <g transform="translate(-95,318)">
+<rect x="0" y="0" width="1" height="40" fill="#00e5ff"/>
+<rect x="3" y="0" width="3" height="40" fill="#d9d9d9"/>
+<rect x="7" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="11" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="15" y="0" width="3" height="40" fill="#d9d9d9"/>
+<rect x="19" y="0" width="3" height="40" fill="#d9d9d9"/>
+<rect x="23" y="0" width="5" height="40" fill="#d9d9d9"/>
+<rect x="29" y="0" width="2" height="40" fill="#00e5ff"/>
+<rect x="33" y="0" width="1" height="40" fill="#d9d9d9"/>
+<rect x="35" y="0" width="4" height="40" fill="#d9d9d9"/>
+<rect x="40" y="0" width="3" height="40" fill="#d9d9d9"/>
+<rect x="45" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="48" y="0" width="4" height="40" fill="#d9d9d9"/>
+<rect x="53" y="0" width="1" height="40" fill="#d9d9d9"/>
+<rect x="56" y="0" width="1" height="40" fill="#00e5ff"/>
+<rect x="59" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="63" y="0" width="1" height="40" fill="#d9d9d9"/>
+<rect x="66" y="0" width="5" height="40" fill="#d9d9d9"/>
+<rect x="72" y="0" width="1" height="40" fill="#d9d9d9"/>
+<rect x="75" y="0" width="1" height="40" fill="#d9d9d9"/>
+<rect x="77" y="0" width="5" height="40" fill="#d9d9d9"/>
+<rect x="83" y="0" width="5" height="40" fill="#00e5ff"/>
+<rect x="89" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="93" y="0" width="4" height="40" fill="#d9d9d9"/>
+<rect x="98" y="0" width="4" height="40" fill="#d9d9d9"/>
+<rect x="103" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="107" y="0" width="5" height="40" fill="#d9d9d9"/>
+<rect x="114" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="117" y="0" width="2" height="40" fill="#00e5ff"/>
+<rect x="120" y="0" width="1" height="40" fill="#d9d9d9"/>
+<rect x="122" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="125" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="129" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="133" y="0" width="5" height="40" fill="#d9d9d9"/>
+<rect x="139" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="143" y="0" width="5" height="40" fill="#00e5ff"/>
+<rect x="149" y="0" width="3" height="40" fill="#d9d9d9"/>
+<rect x="153" y="0" width="3" height="40" fill="#d9d9d9"/>
+<rect x="158" y="0" width="2" height="40" fill="#d9d9d9"/>
+<rect x="162" y="0" width="1" height="40" fill="#d9d9d9"/>
+<rect x="164" y="0" width="4" height="40" fill="#d9d9d9"/>
+<rect x="169" y="0" width="5" height="40" fill="#d9d9d9"/>
+<rect x="175" y="0" width="3" height="40" fill="#00e5ff"/>
+<rect x="180" y="0" width="4" height="40" fill="#d9d9d9"/>
+<rect x="185" y="0" width="4" height="40" fill="#d9d9d9"/>
+            <g clip-path="url(#barcodeClip)">
+              <rect x="0" y="-6" width="190" height="10" fill="url(#scanLine)">
+                <animate attributeName="y" values="-6;36;-6" dur="2.2s" repeatCount="indefinite"/>
+              </rect>
+            </g>
           </g>
-          <text x="118" y="54" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" fill="#5a7080">SAAD-HRP-PK</text>
+          <text x="0" y="372" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" fill="#777777">SAAD-HRP-PK · 2026</text>
         </g>
       </g>
     </g>
@@ -133,91 +131,88 @@
 
   <!-- ================= KPI DASHBOARD ================= -->
   <g font-family="'Courier New',monospace">
-    <text x="620" y="88" font-size="15" letter-spacing="3" fill="#8fb8ff">KPI // OPERATIONAL METRICS</text>
+    <text x="520" y="86" font-size="15" letter-spacing="3" fill="#5a9bff">KPI // OPERATIONAL METRICS</text>
 
-    <g transform="translate(600,110)">
-      <rect width="270" height="150" rx="12" fill="#050a0f" stroke="#2dd4ff" stroke-opacity="0.6"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#132030" stroke-width="7"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#2dd4ff" stroke-width="7" stroke-linecap="round"
-        stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 58 75)" filter="url(#glowC)">
-        <animate id="fill0" attributeName="stroke-dashoffset" from="213.6" to="96.1" dur="1.4s" begin="0.3s" fill="freeze"/>
+    <g transform="translate(500,106)">
+      <rect width="270" height="140" rx="12" fill="#000000" stroke="#00e5ff" stroke-opacity="0.55"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#1a1a1a" stroke-width="7"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#00e5ff" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="201.1" stroke-dashoffset="201.1" transform="rotate(-90 56 70)" filter="url(#glowC)">
+        <animate id="fill0" attributeName="stroke-dashoffset" from="201.1" to="96.1" dur="1.4s" begin="0.3s" fill="freeze"/>
         <animate attributeName="stroke-width" values="7;7.8;7" dur="2.4s" begin="fill0.end" repeatCount="indefinite"/>
       </circle>
-      <text x="58" y="81" text-anchor="middle" font-size="19" font-weight="bold" fill="#2dd4ff">03</text>
-      <text x="112" y="58" font-size="13" font-weight="bold" fill="#eaf6ff" letter-spacing="1">KEY PROJECTS</text>
-      <text x="112" y="78" font-size="10.5" fill="#7c92a3">PacketX Tracer, SPION,</text>
-      <text x="112" y="92" font-size="10.5" fill="#7c92a3">Ethical Hacking Course</text>
+      <text x="56" y="76" text-anchor="middle" font-size="18" font-weight="bold" fill="#00e5ff">03</text>
+      <text x="108" y="52" font-size="13" font-weight="bold" fill="#ffffff" letter-spacing="1">KEY PROJECTS</text>
+      <text x="108" y="72" font-size="10.5" fill="#9a9a9a">PacketX Tracer, SPION,</text>
+      <text x="108" y="86" font-size="10.5" fill="#9a9a9a">Ethical Hacking Course</text>
     </g>
 
-    <g transform="translate(900,110)">
-      <rect width="270" height="150" rx="12" fill="#050a0f" stroke="#ffb020" stroke-opacity="0.6"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#132030" stroke-width="7"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#ffb020" stroke-width="7" stroke-linecap="round"
-        stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 58 75)" filter="url(#glowC)">
-        <animate id="fill1" attributeName="stroke-dashoffset" from="213.6" to="32.0" dur="1.4s" begin="0.5s" fill="freeze"/>
+    <g transform="translate(790,106)">
+      <rect width="270" height="140" rx="12" fill="#000000" stroke="#ff7a00" stroke-opacity="0.55"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#1a1a1a" stroke-width="7"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#ff7a00" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="201.1" stroke-dashoffset="201.1" transform="rotate(-90 56 70)" filter="url(#glowC)">
+        <animate id="fill1" attributeName="stroke-dashoffset" from="201.1" to="32.0" dur="1.4s" begin="0.5s" fill="freeze"/>
         <animate attributeName="stroke-width" values="7;7.8;7" dur="2.4s" begin="fill1.end" repeatCount="indefinite"/>
       </circle>
-      <text x="58" y="81" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb020">10</text>
-      <text x="112" y="58" font-size="13" font-weight="bold" fill="#eaf6ff" letter-spacing="1">TECH STACK</text>
-      <text x="112" y="78" font-size="10.5" fill="#7c92a3">C++, Python, Kali, Wazuh</text>
-      <text x="112" y="92" font-size="10.5" fill="#7c92a3">Wireshark, AWS, Nmap</text>
+      <text x="56" y="76" text-anchor="middle" font-size="18" font-weight="bold" fill="#ff7a00">10</text>
+      <text x="108" y="52" font-size="13" font-weight="bold" fill="#ffffff" letter-spacing="1">TECH STACK</text>
+      <text x="108" y="72" font-size="10.5" fill="#9a9a9a">C++, Python, Kali, Wazuh</text>
+      <text x="108" y="86" font-size="10.5" fill="#9a9a9a">Wireshark, AWS, Nmap</text>
     </g>
 
-    <g transform="translate(600,278)">
-      <rect width="270" height="150" rx="12" fill="#050a0f" stroke="#2dd4ff" stroke-opacity="0.6"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#132030" stroke-width="7"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#2dd4ff" stroke-width="7" stroke-linecap="round"
-        stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 58 75)" filter="url(#glowC)">
-        <animate id="fill2" attributeName="stroke-dashoffset" from="213.6" to="85.5" dur="1.4s" begin="0.7s" fill="freeze"/>
+    <g transform="translate(500,262)">
+      <rect width="270" height="140" rx="12" fill="#000000" stroke="#00e5ff" stroke-opacity="0.55"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#1a1a1a" stroke-width="7"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#00e5ff" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="201.1" stroke-dashoffset="201.1" transform="rotate(-90 56 70)" filter="url(#glowC)">
+        <animate id="fill2" attributeName="stroke-dashoffset" from="201.1" to="85.5" dur="1.4s" begin="0.7s" fill="freeze"/>
         <animate attributeName="stroke-width" values="7;7.8;7" dur="2.4s" begin="fill2.end" repeatCount="indefinite"/>
       </circle>
-      <text x="58" y="81" text-anchor="middle" font-size="19" font-weight="bold" fill="#2dd4ff">04</text>
-      <text x="112" y="58" font-size="13" font-weight="bold" fill="#eaf6ff" letter-spacing="1">FOCUS AREAS</text>
-      <text x="112" y="78" font-size="10.5" fill="#7c92a3">Pentest, Network Sec,</text>
-      <text x="112" y="92" font-size="10.5" fill="#7c92a3">Forensics, Cloud</text>
+      <text x="56" y="76" text-anchor="middle" font-size="18" font-weight="bold" fill="#00e5ff">04</text>
+      <text x="108" y="52" font-size="13" font-weight="bold" fill="#ffffff" letter-spacing="1">FOCUS AREAS</text>
+      <text x="108" y="72" font-size="10.5" fill="#9a9a9a">Pentest, Network Sec,</text>
+      <text x="108" y="86" font-size="10.5" fill="#9a9a9a">Forensics, Cloud</text>
     </g>
 
-    <g transform="translate(900,278)">
-      <rect width="270" height="150" rx="12" fill="#050a0f" stroke="#ffb020" stroke-opacity="0.6"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#132030" stroke-width="7"/>
-      <circle cx="58" cy="75" r="34" fill="none" stroke="#ffb020" stroke-width="7" stroke-linecap="round"
-        stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 58 75)" filter="url(#glowC)">
-        <animate id="fill3" attributeName="stroke-dashoffset" from="213.6" to="10.7" dur="1.4s" begin="0.9s" fill="freeze"/>
+    <g transform="translate(790,262)">
+      <rect width="270" height="140" rx="12" fill="#000000" stroke="#ff7a00" stroke-opacity="0.55"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#1a1a1a" stroke-width="7"/>
+      <circle cx="56" cy="70" r="32" fill="none" stroke="#ff7a00" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="201.1" stroke-dashoffset="201.1" transform="rotate(-90 56 70)" filter="url(#glowC)">
+        <animate id="fill3" attributeName="stroke-dashoffset" from="201.1" to="10.7" dur="1.4s" begin="0.9s" fill="freeze"/>
         <animate attributeName="stroke-width" values="7;7.8;7" dur="2.4s" begin="fill3.end" repeatCount="indefinite"/>
       </circle>
-      <text x="58" y="81" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb020">#1</text>
-      <text x="112" y="58" font-size="13" font-weight="bold" fill="#eaf6ff" letter-spacing="1">RANK</text>
-      <text x="112" y="78" font-size="10.5" fill="#7c92a3">of 150 interns,</text>
-      <text x="112" y="92" font-size="10.5" fill="#7c92a3">Secured X Wave LLP</text>
+      <text x="56" y="76" text-anchor="middle" font-size="18" font-weight="bold" fill="#ff7a00">#1</text>
+      <text x="108" y="52" font-size="13" font-weight="bold" fill="#ffffff" letter-spacing="1">RANK</text>
+      <text x="108" y="72" font-size="10.5" fill="#9a9a9a">of 150 interns,</text>
+      <text x="108" y="86" font-size="10.5" fill="#9a9a9a">Secured X Wave LLP</text>
     </g>
   </g>
 
-  <!-- ================= SYSTEM SIGNAL — continuous equalizer ================= -->
   <g font-family="'Courier New',monospace">
-    <text x="600" y="462" font-size="14" letter-spacing="2" fill="#8fb8ff">SYSTEM SIGNAL</text>
-    <g transform="translate(600,478)">
-<rect x="0" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar0" attributeName="height" from="0" to="67" dur="0.6s" begin="0.62s" fill="freeze"/><animate attributeName="y" from="90" to="23" dur="0.6s" begin="0.62s" fill="freeze"/><animate attributeName="height" values="67;42;67" dur="1.59s" begin="bar0.end" repeatCount="indefinite"/><animate attributeName="y" values="23;48;23" dur="1.59s" begin="bar0.end" repeatCount="indefinite"/></rect>
-<rect x="32" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar1" attributeName="height" from="0" to="66" dur="0.62s" begin="0.15s" fill="freeze"/><animate attributeName="y" from="90" to="24" dur="0.62s" begin="0.15s" fill="freeze"/><animate attributeName="height" values="66;42;66" dur="1.58s" begin="bar1.end" repeatCount="indefinite"/><animate attributeName="y" values="24;48;24" dur="1.58s" begin="bar1.end" repeatCount="indefinite"/></rect>
-<rect x="64" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar2" attributeName="height" from="0" to="65" dur="0.65s" begin="0.63s" fill="freeze"/><animate attributeName="y" from="90" to="25" dur="0.65s" begin="0.63s" fill="freeze"/><animate attributeName="height" values="65;44;65" dur="1.4s" begin="bar2.end" repeatCount="indefinite"/><animate attributeName="y" values="25;46;25" dur="1.4s" begin="bar2.end" repeatCount="indefinite"/></rect>
-<rect x="96" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar3" attributeName="height" from="0" to="64" dur="0.68s" begin="0.07s" fill="freeze"/><animate attributeName="y" from="90" to="26" dur="0.68s" begin="0.07s" fill="freeze"/><animate attributeName="height" values="64;31;64" dur="1.14s" begin="bar3.end" repeatCount="indefinite"/><animate attributeName="y" values="26;59;26" dur="1.14s" begin="bar3.end" repeatCount="indefinite"/></rect>
-<rect x="128" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar4" attributeName="height" from="0" to="51" dur="0.7s" begin="0.32s" fill="freeze"/><animate attributeName="y" from="90" to="39" dur="0.7s" begin="0.32s" fill="freeze"/><animate attributeName="height" values="51;48;51" dur="1.38s" begin="bar4.end" repeatCount="indefinite"/><animate attributeName="y" values="39;42;39" dur="1.38s" begin="bar4.end" repeatCount="indefinite"/></rect>
-<rect x="160" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar5" attributeName="height" from="0" to="70" dur="0.72s" begin="0.52s" fill="freeze"/><animate attributeName="y" from="90" to="20" dur="0.72s" begin="0.52s" fill="freeze"/><animate attributeName="height" values="70;42;70" dur="1.49s" begin="bar5.end" repeatCount="indefinite"/><animate attributeName="y" values="20;48;20" dur="1.49s" begin="bar5.end" repeatCount="indefinite"/></rect>
-<rect x="192" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar6" attributeName="height" from="0" to="50" dur="0.75s" begin="0.05s" fill="freeze"/><animate attributeName="y" from="90" to="40" dur="0.75s" begin="0.05s" fill="freeze"/><animate attributeName="height" values="50;47;50" dur="1.57s" begin="bar6.end" repeatCount="indefinite"/><animate attributeName="y" values="40;43;40" dur="1.57s" begin="bar6.end" repeatCount="indefinite"/></rect>
-<rect x="224" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar7" attributeName="height" from="0" to="56" dur="0.78s" begin="0.48s" fill="freeze"/><animate attributeName="y" from="90" to="34" dur="0.78s" begin="0.48s" fill="freeze"/><animate attributeName="height" values="56;29;56" dur="1.6s" begin="bar7.end" repeatCount="indefinite"/><animate attributeName="y" values="34;61;34" dur="1.6s" begin="bar7.end" repeatCount="indefinite"/></rect>
-<rect x="256" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar8" attributeName="height" from="0" to="60" dur="0.8s" begin="0.67s" fill="freeze"/><animate attributeName="y" from="90" to="30" dur="0.8s" begin="0.67s" fill="freeze"/><animate attributeName="height" values="60;42;60" dur="1.25s" begin="bar8.end" repeatCount="indefinite"/><animate attributeName="y" values="30;48;30" dur="1.25s" begin="bar8.end" repeatCount="indefinite"/></rect>
-<rect x="288" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar9" attributeName="height" from="0" to="57" dur="0.82s" begin="0.40s" fill="freeze"/><animate attributeName="y" from="90" to="33" dur="0.82s" begin="0.40s" fill="freeze"/><animate attributeName="height" values="57;44;57" dur="1.41s" begin="bar9.end" repeatCount="indefinite"/><animate attributeName="y" values="33;46;33" dur="1.41s" begin="bar9.end" repeatCount="indefinite"/></rect>
-<rect x="320" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar10" attributeName="height" from="0" to="64" dur="0.85s" begin="0.33s" fill="freeze"/><animate attributeName="y" from="90" to="26" dur="0.85s" begin="0.33s" fill="freeze"/><animate attributeName="height" values="64;30;64" dur="1.42s" begin="bar10.end" repeatCount="indefinite"/><animate attributeName="y" values="26;60;26" dur="1.42s" begin="bar10.end" repeatCount="indefinite"/></rect>
-<rect x="352" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar11" attributeName="height" from="0" to="76" dur="0.88s" begin="0.20s" fill="freeze"/><animate attributeName="y" from="90" to="14" dur="0.88s" begin="0.20s" fill="freeze"/><animate attributeName="height" values="76;45;76" dur="0.97s" begin="bar11.end" repeatCount="indefinite"/><animate attributeName="y" values="14;45;14" dur="0.97s" begin="bar11.end" repeatCount="indefinite"/></rect>
-<rect x="384" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar12" attributeName="height" from="0" to="66" dur="0.9s" begin="0.06s" fill="freeze"/><animate attributeName="y" from="90" to="24" dur="0.9s" begin="0.06s" fill="freeze"/><animate attributeName="height" values="66;35;66" dur="1.13s" begin="bar12.end" repeatCount="indefinite"/><animate attributeName="y" values="24;55;24" dur="1.13s" begin="bar12.end" repeatCount="indefinite"/></rect>
-<rect x="416" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar13" attributeName="height" from="0" to="62" dur="0.93s" begin="0.23s" fill="freeze"/><animate attributeName="y" from="90" to="28" dur="0.93s" begin="0.23s" fill="freeze"/><animate attributeName="height" values="62;31;62" dur="0.99s" begin="bar13.end" repeatCount="indefinite"/><animate attributeName="y" values="28;59;28" dur="0.99s" begin="bar13.end" repeatCount="indefinite"/></rect>
-<rect x="448" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar14" attributeName="height" from="0" to="50" dur="0.95s" begin="0.00s" fill="freeze"/><animate attributeName="y" from="90" to="40" dur="0.95s" begin="0.00s" fill="freeze"/><animate attributeName="height" values="50;30;50" dur="1.58s" begin="bar14.end" repeatCount="indefinite"/><animate attributeName="y" values="40;60;40" dur="1.58s" begin="bar14.end" repeatCount="indefinite"/></rect>
-<rect x="480" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar15" attributeName="height" from="0" to="51" dur="0.97s" begin="0.78s" fill="freeze"/><animate attributeName="y" from="90" to="39" dur="0.97s" begin="0.78s" fill="freeze"/><animate attributeName="height" values="51;34;51" dur="1.28s" begin="bar15.end" repeatCount="indefinite"/><animate attributeName="y" values="39;56;39" dur="1.28s" begin="bar15.end" repeatCount="indefinite"/></rect>
-<rect x="512" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar16" attributeName="height" from="0" to="63" dur="1.0s" begin="0.50s" fill="freeze"/><animate attributeName="y" from="90" to="27" dur="1.0s" begin="0.50s" fill="freeze"/><animate attributeName="height" values="63;40;63" dur="0.96s" begin="bar16.end" repeatCount="indefinite"/><animate attributeName="y" values="27;50;27" dur="0.96s" begin="bar16.end" repeatCount="indefinite"/></rect>
-<rect x="544" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar17" attributeName="height" from="0" to="60" dur="1.02s" begin="0.27s" fill="freeze"/><animate attributeName="y" from="90" to="30" dur="1.02s" begin="0.27s" fill="freeze"/><animate attributeName="height" values="60;36;60" dur="0.97s" begin="bar17.end" repeatCount="indefinite"/><animate attributeName="y" values="30;54;30" dur="0.97s" begin="bar17.end" repeatCount="indefinite"/></rect>
-<rect x="576" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar18" attributeName="height" from="0" to="74" dur="1.05s" begin="0.11s" fill="freeze"/><animate attributeName="y" from="90" to="16" dur="1.05s" begin="0.11s" fill="freeze"/><animate attributeName="height" values="74;41;74" dur="1.64s" begin="bar18.end" repeatCount="indefinite"/><animate attributeName="y" values="16;49;16" dur="1.64s" begin="bar18.end" repeatCount="indefinite"/></rect>
-<rect x="608" y="90" width="26" height="0" rx="3" fill="url(#barFillC)"><animate id="bar19" attributeName="height" from="0" to="50" dur="1.07s" begin="0.64s" fill="freeze"/><animate attributeName="y" from="90" to="40" dur="1.07s" begin="0.64s" fill="freeze"/><animate attributeName="height" values="50;31;50" dur="0.95s" begin="bar19.end" repeatCount="indefinite"/><animate attributeName="y" values="40;59;40" dur="0.95s" begin="bar19.end" repeatCount="indefinite"/></rect>
+    <text x="500" y="432" font-size="14" letter-spacing="2" fill="#5a9bff">SYSTEM SIGNAL</text>
+    <g transform="translate(500,448)">
+<rect x="0" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar0" attributeName="height" from="0" to="61" dur="0.6s" begin="0.62s" fill="freeze"/><animate attributeName="y" from="80" to="19" dur="0.6s" begin="0.62s" fill="freeze"/><animate attributeName="height" values="61;38;61" dur="1.59s" begin="bar0.end" repeatCount="indefinite"/><animate attributeName="y" values="19;42;19" dur="1.59s" begin="bar0.end" repeatCount="indefinite"/></rect>
+<rect x="33" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar1" attributeName="height" from="0" to="60" dur="0.62s" begin="0.15s" fill="freeze"/><animate attributeName="y" from="80" to="20" dur="0.62s" begin="0.15s" fill="freeze"/><animate attributeName="height" values="60;38;60" dur="1.58s" begin="bar1.end" repeatCount="indefinite"/><animate attributeName="y" values="20;42;20" dur="1.58s" begin="bar1.end" repeatCount="indefinite"/></rect>
+<rect x="66" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar2" attributeName="height" from="0" to="59" dur="0.65s" begin="0.63s" fill="freeze"/><animate attributeName="y" from="80" to="21" dur="0.65s" begin="0.63s" fill="freeze"/><animate attributeName="height" values="59;40;59" dur="1.4s" begin="bar2.end" repeatCount="indefinite"/><animate attributeName="y" values="21;40;21" dur="1.4s" begin="bar2.end" repeatCount="indefinite"/></rect>
+<rect x="99" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar3" attributeName="height" from="0" to="58" dur="0.68s" begin="0.07s" fill="freeze"/><animate attributeName="y" from="80" to="22" dur="0.68s" begin="0.07s" fill="freeze"/><animate attributeName="height" values="58;27;58" dur="1.14s" begin="bar3.end" repeatCount="indefinite"/><animate attributeName="y" values="22;53;22" dur="1.14s" begin="bar3.end" repeatCount="indefinite"/></rect>
+<rect x="132" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar4" attributeName="height" from="0" to="63" dur="0.7s" begin="0.77s" fill="freeze"/><animate attributeName="y" from="80" to="17" dur="0.7s" begin="0.77s" fill="freeze"/><animate attributeName="height" values="63;25;63" dur="1.69s" begin="bar4.end" repeatCount="indefinite"/><animate attributeName="y" values="17;55;17" dur="1.69s" begin="bar4.end" repeatCount="indefinite"/></rect>
+<rect x="165" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar5" attributeName="height" from="0" to="63" dur="0.72s" begin="0.42s" fill="freeze"/><animate attributeName="y" from="80" to="17" dur="0.72s" begin="0.42s" fill="freeze"/><animate attributeName="height" values="63;29;63" dur="0.91s" begin="bar5.end" repeatCount="indefinite"/><animate attributeName="y" values="17;51;17" dur="0.91s" begin="bar5.end" repeatCount="indefinite"/></rect>
+<rect x="198" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar6" attributeName="height" from="0" to="45" dur="0.75s" begin="0.19s" fill="freeze"/><animate attributeName="y" from="80" to="35" dur="0.75s" begin="0.19s" fill="freeze"/><animate attributeName="height" values="45;25;45" dur="1.05s" begin="bar6.end" repeatCount="indefinite"/><animate attributeName="y" values="35;55;35" dur="1.05s" begin="bar6.end" repeatCount="indefinite"/></rect>
+<rect x="231" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar7" attributeName="height" from="0" to="68" dur="0.78s" begin="0.35s" fill="freeze"/><animate attributeName="y" from="80" to="12" dur="0.78s" begin="0.35s" fill="freeze"/><animate attributeName="height" values="68;24;68" dur="1.27s" begin="bar7.end" repeatCount="indefinite"/><animate attributeName="y" values="12;56;12" dur="1.27s" begin="bar7.end" repeatCount="indefinite"/></rect>
+<rect x="264" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar8" attributeName="height" from="0" to="60" dur="0.8s" begin="0.24s" fill="freeze"/><animate attributeName="y" from="80" to="20" dur="0.8s" begin="0.24s" fill="freeze"/><animate attributeName="height" values="60;30;60" dur="1.09s" begin="bar8.end" repeatCount="indefinite"/><animate attributeName="y" values="20;50;20" dur="1.09s" begin="bar8.end" repeatCount="indefinite"/></rect>
+<rect x="297" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar9" attributeName="height" from="0" to="65" dur="0.82s" begin="0.52s" fill="freeze"/><animate attributeName="y" from="80" to="15" dur="0.82s" begin="0.52s" fill="freeze"/><animate attributeName="height" values="65;24;65" dur="0.97s" begin="bar9.end" repeatCount="indefinite"/><animate attributeName="y" values="15;56;15" dur="0.97s" begin="bar9.end" repeatCount="indefinite"/></rect>
+<rect x="330" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar10" attributeName="height" from="0" to="61" dur="0.85s" begin="0.67s" fill="freeze"/><animate attributeName="y" from="80" to="19" dur="0.85s" begin="0.67s" fill="freeze"/><animate attributeName="height" values="61;37;61" dur="1.7s" begin="bar10.end" repeatCount="indefinite"/><animate attributeName="y" values="19;43;19" dur="1.7s" begin="bar10.end" repeatCount="indefinite"/></rect>
+<rect x="363" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar11" attributeName="height" from="0" to="54" dur="0.88s" begin="0.41s" fill="freeze"/><animate attributeName="y" from="80" to="26" dur="0.88s" begin="0.41s" fill="freeze"/><animate attributeName="height" values="54;32;54" dur="1.51s" begin="bar11.end" repeatCount="indefinite"/><animate attributeName="y" values="26;48;26" dur="1.51s" begin="bar11.end" repeatCount="indefinite"/></rect>
+<rect x="396" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar12" attributeName="height" from="0" to="46" dur="0.9s" begin="0.09s" fill="freeze"/><animate attributeName="y" from="80" to="34" dur="0.9s" begin="0.09s" fill="freeze"/><animate attributeName="height" values="46;24;46" dur="1.35s" begin="bar12.end" repeatCount="indefinite"/><animate attributeName="y" values="34;56;34" dur="1.35s" begin="bar12.end" repeatCount="indefinite"/></rect>
+<rect x="429" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar13" attributeName="height" from="0" to="53" dur="0.93s" begin="0.77s" fill="freeze"/><animate attributeName="y" from="80" to="27" dur="0.93s" begin="0.77s" fill="freeze"/><animate attributeName="height" values="53;27;53" dur="1.21s" begin="bar13.end" repeatCount="indefinite"/><animate attributeName="y" values="27;53;27" dur="1.21s" begin="bar13.end" repeatCount="indefinite"/></rect>
+<rect x="462" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar14" attributeName="height" from="0" to="50" dur="0.95s" begin="0.73s" fill="freeze"/><animate attributeName="y" from="80" to="30" dur="0.95s" begin="0.73s" fill="freeze"/><animate attributeName="height" values="50;24;50" dur="1.07s" begin="bar14.end" repeatCount="indefinite"/><animate attributeName="y" values="30;56;30" dur="1.07s" begin="bar14.end" repeatCount="indefinite"/></rect>
+<rect x="495" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar15" attributeName="height" from="0" to="56" dur="0.97s" begin="0.32s" fill="freeze"/><animate attributeName="y" from="80" to="24" dur="0.97s" begin="0.32s" fill="freeze"/><animate attributeName="height" values="56;39;56" dur="1.68s" begin="bar15.end" repeatCount="indefinite"/><animate attributeName="y" values="24;41;24" dur="1.68s" begin="bar15.end" repeatCount="indefinite"/></rect>
+<rect x="528" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar16" attributeName="height" from="0" to="62" dur="1.0s" begin="0.62s" fill="freeze"/><animate attributeName="y" from="80" to="18" dur="1.0s" begin="0.62s" fill="freeze"/><animate attributeName="height" values="62;26;62" dur="1.4s" begin="bar16.end" repeatCount="indefinite"/><animate attributeName="y" values="18;54;18" dur="1.4s" begin="bar16.end" repeatCount="indefinite"/></rect>
+<rect x="561" y="80" width="27" height="0" rx="3" fill="url(#barFillC)"><animate id="bar17" attributeName="height" from="0" to="54" dur="1.02s" begin="0.27s" fill="freeze"/><animate attributeName="y" from="80" to="26" dur="1.02s" begin="0.27s" fill="freeze"/><animate attributeName="height" values="54;32;54" dur="0.97s" begin="bar17.end" repeatCount="indefinite"/><animate attributeName="y" values="26;48;26" dur="0.97s" begin="bar17.end" repeatCount="indefinite"/></rect>
     </g>
-    <circle cx="600" cy="596" r="5" fill="#27c93f"><animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
-    <text x="614" y="601" font-size="12" fill="#5fe3ff" letter-spacing="1">STATUS: ONLINE</text>
+    <circle cx="500" cy="548" r="5" fill="#27c93f"><animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+    <text x="514" y="553" font-size="12" fill="#00e5ff" letter-spacing="1">STATUS: ONLINE</text>
   </g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMTU1OGIzMS1kNjAyLTQ2MzctOWQ1OC00MzVkZDliNmYwZDEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDM700KaySLgxx7nIx9pyBAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNjBjZjIzOC0zZDc5LTQ5NmEtYTMzZC0yY2MxNGIxODI3NzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoO8+b5Wh4forJZwjJlCbVeQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLvH27jj06SeZ78zNbiSk8hLs5+AucUeH4RuMzaLLsyukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGbcZBPPsznAB7ODYvkJrMUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIE6EAk72T41+lIZNv4Ykpb7UbsyR4RxE2frSJU+09n8EZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GV2vZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQxNTU4YjMxLWQ2MDItNDYzNy05ZDU4LTQzNWRkOWI2ZjBkMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg0YjM4NWVjLWY0MzYtNDA4Yy04Y2JkLWViMjgxZjIwNDAxOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAu8fbuOPTpJ5nvzM1uJKTyEuzn4C5xR4fhG4zNosuzK6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJmJLbgFi/FRH/qSP65jRonbqaldVaZtcP2cT/o2IVIuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6afazqQzAk93gd2ZVEKiqz3QmubIcuab7qms6xJff610Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBOTrAUfrlKOoXV/IGSe3QzZiX5rn3N55hnei3IMnfazVoHZVW5mas+wtU9AhdgL5r+cABb1SONV56gNZ4ADC30=</c2pa:manifest></metadata></svg>
+</svg>
