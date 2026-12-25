@@ -56,7 +56,7 @@ only.
 
 ## Skills
 
-| Area | |
+| Area | What I work with |
 |---|---|
 | **Offensive** | Reconnaissance, SQL injection, XSS, Wi-Fi testing, OSINT, Burp Suite, Nmap, WPScan |
 | **Defensive** | Wazuh SIEM, Wireshark, digital forensics, steganography analysis |
